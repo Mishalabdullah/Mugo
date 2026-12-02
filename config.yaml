@@ -296,19 +296,20 @@ params:
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
-      - title: dressme.space
-        content: A web app used to create blogs from the user voice input and also works as audio note taking app where all voice recordings are transcribed and stored.
-        image: /images/dressme.png
+      - title: volls
+        content: A Chrome extension that adds a five-second breathing pause before opening distracting websites you choose.
+        image: /images/volls.webp
         featured:
           name: website
-          link: https://dressme.space
+          link: https://volls.co
         badges:
-          - "AI"
-          - "Nextjs"
-          - "javascript"
+          - "Chrome Extension"
+          - "TypeScript"
+          - "Manifest V3"
         links:
-          # - icon: fab fa-github
-          #   url: https://github.com/gurusabarish/converter
+          - label: Add to Chrome
+            url: https://chromewebstore.google.com/detail/volls/nndiccgojighnkdfiekmingfiahooagp
+            primary: true
 
       - title: Openreview.si
         content: Opensource Code Review Agent
