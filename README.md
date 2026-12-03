@@ -2,6 +2,9 @@
 
 Dark-only Astro website using locally hosted Inter. The original `config.yaml` remains the source for profile, project, experience, achievement, and social information. `static/` is Astro’s public asset directory, so existing image and document URLs keep working.
 
+
+
+
 ## Development
 
 Requires Node 22.12 or later.
