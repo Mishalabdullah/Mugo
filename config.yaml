@@ -294,7 +294,7 @@ params:
     items:
       - title: Kryate
         content: An AI Native Resume Builder App.
-        image: /images/kryate.svg
+        image: /images/kryate-home.png
         featured:
           name: website
           link: https://kryate.com
@@ -327,7 +327,7 @@ params:
 
       - title: Openreview.si
         content: Opensource Code Review Agent
-        image: /images/focusjournal.png
+        image: /images/openreview-home.png
         featured:
           name: webstie
           link: https://openreview.si

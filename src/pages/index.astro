@@ -64,9 +64,9 @@ const experienceSummaries: Record<string, string> = {
     </div>
     <p class="section-intro">AI tools, a more intentional internet, and a simpler way into open networks.</p>
     <div class="project-grid">
-      {projects.map((project: any, index: number) => (
-        <article class:list={['project-card', { 'compact-project': index > 1 }]}>
-          {index < 2 && <a class="project-image" href={project.featured.link} tabindex="-1" aria-hidden="true"><OptimizedImage src={project.image} alt="" width={800} height={496} /></a>}
+      {projects.map((project: any) => (
+        <article class="project-card">
+          <a class="project-image" href={project.featured.link} tabindex="-1" aria-hidden="true"><OptimizedImage src={project.image} alt="" width={800} height={496} /></a>
           <div class="project-details">
             <div>
               <p class="eyebrow">{project.title === 'Beckn Onix GUI' ? 'MERGED UPSTREAM' : project.title === 'Openreview.si' ? 'OPEN SOURCE' : 'INDEPENDENT PRODUCT'}</p>
@@ -187,7 +187,6 @@ const experienceSummaries: Record<string, string> = {
   .project-details .eyebrow { margin-bottom: 12px; }
   .project-details { padding-top: 20px; }
   .project-details .tags { margin-block: 16px; }
-  .compact-project { padding: 6px 26px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
   .experience-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; }
   .experience-layout > div > p { max-width: 440px; }
   .experience-list article { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 24px; }
