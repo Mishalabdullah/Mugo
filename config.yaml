@@ -147,6 +147,20 @@ params:
     enable: true
     # title: "Custom Name"
     items:
+      - job: "Founding Engineer"
+        company: "Kernel 42"
+        companyUrl: "https://kernel42.ai"
+        date: "Jan 2026 - Present"
+        featuredLink:
+          name: "Certificate"
+          enable: false
+          url: ""
+        info:
+          enable: true
+          content: Founding Engineer at Kernel 42.
+        content: |
+          Working as a Founding Engineer at Kernel 42 since January 2026.
+
       - job: "Software Engineer"
         company: "Docket AI"
         companyUrl: "https://docket.io"
