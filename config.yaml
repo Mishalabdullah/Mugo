@@ -132,16 +132,22 @@ params:
 
   youtubeVideos:
     enable: true
-    title: "My YouTube Videos"
+    title: "Popular on YouTube"
     channelUrl: "https://www.youtube.com/@Mishal-Abdullah/videos"
     limit: 8
     autoImport:
       enable: true
       channelId: "UCaZ29euYiOtGImfDcJ_C-Gw"
     items:
-      - title: "Latest upload"
-        videoUrl: "https://www.youtube.com/shorts/pwbFuq47CqA"
-        thumbnailUrl: "https://i3.ytimg.com/vi/pwbFuq47CqA/hqdefault.jpg"
+      - title: "Installing Omarchy On Macbook M1 Pro"
+        videoUrl: "https://www.youtube.com/watch?v=M-6kydLGrgw"
+        thumbnailUrl: "https://i.ytimg.com/vi/M-6kydLGrgw/mqdefault.jpg"
+      - title: "The perfect laptop for most people | 750$"
+        videoUrl: "https://www.youtube.com/watch?v=yLCVqqdQcN4"
+        thumbnailUrl: "https://i.ytimg.com/vi/yLCVqqdQcN4/mqdefault.jpg"
+      - title: "My Everyday Carry as a Software Developer Who Works Remotely"
+        videoUrl: "https://www.youtube.com/watch?v=1V6vXiUq4ns"
+        thumbnailUrl: "https://i.ytimg.com/vi/1V6vXiUq4ns/mqdefault.jpg"
 
   experience:
     enable: true
