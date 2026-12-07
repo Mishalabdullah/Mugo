@@ -1,8 +1,18 @@
 ---
-const links = [['About', '/about/'], ['Articles', '/blogs/'], ['Projects', '/projects/'], ['Gallery', '/gallery/']];
+const isHome = Astro.url.pathname === '/';
+const links = isHome
+  ? [['Work', '#work'], ['Highlights', '#highlights'], ['About', '#about'], ['Writing', '#writing']]
+  : [['Overview', '/'], ['About', '/about/'], ['Projects', '/projects/'], ['Articles', '/blogs/']];
 ---
 <header class="header container">
   <a class="wordmark" href="/" aria-label="Mishal Abdullah home">mishal<span>.</span></a>
-  <nav aria-label="Main navigation">{links.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>{label}</a>)}</nav>
-  <a class="header-cta" href="/contact/">Let’s connect <span aria-hidden="true">↗</span></a>
+  <nav aria-label="Main navigation">{links.map(([label, href]) => <a href={href} aria-current={(href === '/' ? isHome : Astro.url.pathname.startsWith(href)) ? 'page' : undefined}>{label}</a>)}</nav>
+  <a class="header-cta" href={isHome ? '#connect' : '/contact/'}>Let’s connect <span aria-hidden="true">↗</span></a>
 </header>
+<style>
+  nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
+  @media (max-width: 750px) {
+    .header nav { flex-wrap: wrap; gap: 4px 18px; }
+  }
+</style>
